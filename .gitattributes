@@ -1,0 +1,2 @@
+# Modulos VBA: conservar CRLF para que el editor de VBA los importe bien
+*.bas -text

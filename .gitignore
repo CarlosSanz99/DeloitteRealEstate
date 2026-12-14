@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Nunca versionar libros ni salidas de inventario
+*.xlsx
+*.xlsm
+*.xlsb
+*_NO_COMPARTIR_*
