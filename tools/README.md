@@ -1,5 +1,8 @@
 # Herramientas
 
+> **¿Solo usas Excel?** Usa la macro `InventarioLibro.bas`. Los pasos están en [LEEME_macro_inventario.md](LEEME_macro_inventario.md).
+> Genera el mismo inventario en un libro de Excel y no necesita Python.
+
 ## `inventario_libro.py` — inventario estructural seguro de un libro Excel
 
 Lee un `.xlsx` o `.xlsm` **solo en modo lectura** y genera el mapa de su estructura
