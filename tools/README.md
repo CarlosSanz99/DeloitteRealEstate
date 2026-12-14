@@ -1,7 +1,9 @@
 # Herramientas
 
-> **¿Solo usas Excel?** Usa la macro `InventarioLibro.bas`. Los pasos están en [LEEME_macro_inventario.md](LEEME_macro_inventario.md).
-> Genera el mismo inventario en un libro de Excel y no necesita Python.
+> **¿Solo usas Excel y solo puedes pegar texto en el chat?** Usa la macro `InformeEstructuraTexto.bas`. Los pasos están en [LEEME_informe_texto.md](LEEME_informe_texto.md).
+> Genera un informe estructural en bloques de texto para copiar y pegar. Todo sale con alias y generalizado.
+>
+> **¿Puedes compartir un archivo?** La macro `InventarioLibro.bas` crea el inventario en un libro de Excel. Los pasos están en [LEEME_macro_inventario.md](LEEME_macro_inventario.md).
 
 ## `inventario_libro.py` — inventario estructural seguro de un libro Excel
 
